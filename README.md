@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshara-001/LeetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2012-sum-of-beauty-in-the-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2012-sum-of-beauty-in-the-array) |
@@ -48,5 +49,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
+## Math
+|  |
+| ------- |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
+## Sorting
+|  |
+| ------- |
+| [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 <!---LeetCode Topics End-->
