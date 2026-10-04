@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshara-001/LeetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
+| [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 ## Hash Table
 |  |
 | ------- |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 | [2865-beautiful-towers-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2865-beautiful-towers-i) |
 ## Monotonic Stack
 |  |
@@ -38,10 +40,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
+| [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 ## Binary Search
 |  |
 | ------- |
@@ -59,4 +63,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
+## Greedy
+|  |
+| ------- |
+| [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 <!---LeetCode Topics End-->
