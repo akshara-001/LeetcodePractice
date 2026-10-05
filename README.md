@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0624-maximum-distance-in-arrays](https://github.com/akshara-001/LeetcodePractice/tree/master/0624-maximum-distance-in-arrays) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1200-minimum-absolute-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1200-minimum-absolute-difference) |
+| [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Stack
@@ -71,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1200-minimum-absolute-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1200-minimum-absolute-difference) |
+| [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 ## Greedy
 |  |
 | ------- |
