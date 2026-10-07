@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
+| [0516-longest-palindromic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0516-longest-palindromic-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
+| [0516-longest-palindromic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/akshara-001/LeetcodePractice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
