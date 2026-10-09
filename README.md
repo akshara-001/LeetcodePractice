@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
 | [0624-maximum-distance-in-arrays](https://github.com/akshara-001/LeetcodePractice/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
+| [0764-largest-plus-sign](https://github.com/akshara-001/LeetcodePractice/tree/master/0764-largest-plus-sign) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1200-minimum-absolute-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1200-minimum-absolute-difference) |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0516-longest-palindromic-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
+| [0764-largest-plus-sign](https://github.com/akshara-001/LeetcodePractice/tree/master/0764-largest-plus-sign) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
 | [1143-longest-common-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1143-longest-common-subsequence) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
