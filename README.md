@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
 | [0334-increasing-triplet-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0334-increasing-triplet-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
 | [0624-maximum-distance-in-arrays](https://github.com/akshara-001/LeetcodePractice/tree/master/0624-maximum-distance-in-arrays) |
@@ -37,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
 | [0516-longest-palindromic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0516-longest-palindromic-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
@@ -147,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
+| [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -178,4 +181,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
