@@ -28,7 +28,16 @@ vector<int> dp;
             }
         }
         dp.resize(n + 1, -1);
-        return solve(0,nums , k, trim);
+       dp[n] = 0;
+       for(int i = n -1;i>=0;i--){
+         int ans = INT_MAX;
+    for(int j = i;j<nums.size();j++){
+       int p = trim[i][j] + k + solve(j + 1, nums, k , trim);
+       ans = min(ans, p);
+    }
+    dp[i] = ans;
+       }
+        return dp[0];
        
     }
 };
