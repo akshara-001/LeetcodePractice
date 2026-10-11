@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
+| [2778-sum-of-squares-of-special-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2865-beautiful-towers-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2865-beautiful-towers-i) |
 ## Dynamic Programming
 |  |
@@ -196,4 +197,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
+## Enumeration
+|  |
+| ------- |
+| [2778-sum-of-squares-of-special-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2778-sum-of-squares-of-special-elements) |
 <!---LeetCode Topics End-->
