@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2012-sum-of-beauty-in-the-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2012-sum-of-beauty-in-the-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2016-maximum-difference-between-increasing-elements) |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
 | [1143-longest-common-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1143-longest-common-subsequence) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
@@ -202,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
+| [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 ## Simulation
 |  |
 | ------- |
