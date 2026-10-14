@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/0416-partition-equal-subset-sum) |
 | [0624-maximum-distance-in-arrays](https://github.com/akshara-001/LeetcodePractice/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0764-largest-plus-sign](https://github.com/akshara-001/LeetcodePractice/tree/master/0764-largest-plus-sign) |
 | [0983-minimum-cost-for-tickets](https://github.com/akshara-001/LeetcodePractice/tree/master/0983-minimum-cost-for-tickets) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0516-longest-palindromic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0516-longest-palindromic-subsequence) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0764-largest-plus-sign](https://github.com/akshara-001/LeetcodePractice/tree/master/0764-largest-plus-sign) |
 | [0983-minimum-cost-for-tickets](https://github.com/akshara-001/LeetcodePractice/tree/master/0983-minimum-cost-for-tickets) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Breadth-First Search
 |  |
@@ -187,11 +190,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Bitmask
 |  |
 | ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Matrix
 |  |
@@ -228,4 +233,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/0416-partition-equal-subset-sum) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/akshara-001/LeetcodePractice/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+## Memoization
+|  |
+| ------- |
+| [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 <!---LeetCode Topics End-->
