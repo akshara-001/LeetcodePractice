@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshara-001/LeetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0300-longest-increasing-subsequence) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshara-001/LeetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
 | [0300-longest-increasing-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0300-longest-increasing-subsequence) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
@@ -93,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
 | [0516-longest-palindromic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0516-longest-palindromic-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/akshara-001/LeetcodePractice/tree/master/0678-valid-parenthesis-string) |
@@ -170,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
@@ -239,5 +244,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Memoization
 |  |
 | ------- |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
+## Trie
+|  |
+| ------- |
+| [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 <!---LeetCode Topics End-->
