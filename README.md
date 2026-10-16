@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1143-longest-common-subsequence) |
 | [1696-jump-game-vi](https://github.com/akshara-001/LeetcodePractice/tree/master/1696-jump-game-vi) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
+| [1871-jump-game-vii](https://github.com/akshara-001/LeetcodePractice/tree/master/1871-jump-game-vii) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1143-longest-common-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1143-longest-common-subsequence) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshara-001/LeetcodePractice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
+| [1871-jump-game-vii](https://github.com/akshara-001/LeetcodePractice/tree/master/1871-jump-game-vii) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/akshara-001/LeetcodePractice/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 ## Bracket Sequences
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0239-sliding-window-maximum](https://github.com/akshara-001/LeetcodePractice/tree/master/0239-sliding-window-maximum) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1871-jump-game-vii](https://github.com/akshara-001/LeetcodePractice/tree/master/1871-jump-game-vii) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Math
 |  |
@@ -184,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1871-jump-game-vii](https://github.com/akshara-001/LeetcodePractice/tree/master/1871-jump-game-vii) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
 ## Backtracking
