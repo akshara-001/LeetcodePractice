@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
+| [1995-count-special-quadruplets](https://github.com/akshara-001/LeetcodePractice/tree/master/1995-count-special-quadruplets) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2012-sum-of-beauty-in-the-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2012-sum-of-beauty-in-the-array) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2016-maximum-difference-between-increasing-elements) |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
+| [1995-count-special-quadruplets](https://github.com/akshara-001/LeetcodePractice/tree/master/1995-count-special-quadruplets) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
 | [2453-destroy-sequential-targets](https://github.com/akshara-001/LeetcodePractice/tree/master/2453-destroy-sequential-targets) |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [1995-count-special-quadruplets](https://github.com/akshara-001/LeetcodePractice/tree/master/1995-count-special-quadruplets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2778-sum-of-squares-of-special-elements) |
 ## Counting
 |  |
