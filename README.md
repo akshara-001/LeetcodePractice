@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/akshara-001/LeetcodePractice/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
 ## Dynamic Programming
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/akshara-001/LeetcodePractice/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
+| [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 ## Stack
 |  |
