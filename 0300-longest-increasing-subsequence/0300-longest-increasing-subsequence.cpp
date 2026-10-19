@@ -2,15 +2,13 @@ class Solution {
 public:
     int lengthOfLIS(vector<int>& nums) {
         vector<int> lis;
-        for(auto it : nums){
-            if(lis.empty() || lis.back() < it){
-                lis.push_back(it);
+        for(int i =0;i<nums.size();i++){
+            if(!lis.empty() && lis.back() >= nums[i]){
+                auto it = lower_bound(lis.begin(), lis.end() ,nums[i]);
+                int idx = it - lis.begin();
+                lis[idx] = nums[i];
             }
-            else {
-                auto l_b = lower_bound(lis.begin(), lis.end(), it);
-                int ind = l_b - lis.begin();
-                lis[ind]  = it;
-            }
+            else lis.push_back(nums[i]);
         }
         return lis.size();
     }
