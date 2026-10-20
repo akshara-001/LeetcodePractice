@@ -10,7 +10,6 @@ public:
             if(x < 0)return false;
             if(x > 0){
             if(i+k>n)return false;
-            diff[i]+=x;
                 active+=x;
             diff[i+k]-=x;
             }
