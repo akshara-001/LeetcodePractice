@@ -39,8 +39,47 @@ vector<vector<int>> dp;
     return  dp[i][z] = (p + np)%mod;
   }
     int countSpecialSubsequences(vector<int>& nums) {
-        dp.resize(nums.size(), vector<int>(4, -1));
-       return solve(0,0,nums);
+        int n = nums.size();
+        dp.resize(nums.size() + 1, vector<int>(4, -1));
+           
+           dp[n][3]= 1;
+           dp[n][2] = 0;
+           dp[n][1] = 0;
+           dp[n][0] = 0;
+        for(int i = n - 1;i>=0;i--){
+            for(int z = 3;z>=0;z--){
+    int p = 0;
+    if(z == 0){
+        if(nums[i] == 0){
+            p = dp[i+1][1];
+        }
+    }
+    else if(z == 1){
+        if(nums[i] == 0){
+            p = dp[i+1][z];
+        }
+        else if(nums[i] == 1){
+            p = dp[i + 1][2];
+        }
+    }
+    else if(z == 2){
+        if(nums[i] == 1){
+            p = dp[i+1][z]%mod;
+        }
+        else if(nums[i] == 2){
+            p = dp[i+1][3]%mod;
+        }
+    }
+    else {
+        if(nums[i] == 2){
+            p = dp[i + 1][z]%mod;
+        }
+    }
+    int np = dp[i + 1][z]%mod;
+    dp[i][z] = (p + np)%mod;
+            }
+        }
+       return dp[0][0];
         
         
     }
