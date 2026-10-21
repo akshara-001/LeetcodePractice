@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [1955-count-number-of-special-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1955-count-number-of-special-subsequences) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/akshara-001/LeetcodePractice/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [1995-count-special-quadruplets](https://github.com/akshara-001/LeetcodePractice/tree/master/1995-count-special-quadruplets) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/akshara-001/LeetcodePractice/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0334-increasing-triplet-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0334-increasing-triplet-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/akshara-001/LeetcodePractice/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 ## Longest Common Subsequence
 |  |
 | ------- |
@@ -338,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Indexed Tree
 |  |
 | ------- |
+| [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/akshara-001/LeetcodePractice/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 ## Segment Tree
