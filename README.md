@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/akshara-001/LeetcodePractice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/akshara-001/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/akshara-001/LeetcodePractice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3644-maximum-k-to-sort-a-permutation](https://github.com/akshara-001/LeetcodePractice/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Bitmask
 |  |
 | ------- |
