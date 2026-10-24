@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/akshara-001/LeetcodePractice/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
+| [2409-count-days-spent-together](https://github.com/akshara-001/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Bracket Sequences
 |  |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2409-count-days-spent-together](https://github.com/akshara-001/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3886-sum-of-sortable-integers](https://github.com/akshara-001/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
 ## Sorting
