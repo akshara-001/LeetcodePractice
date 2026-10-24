@@ -1,17 +1,16 @@
 class Solution {
 public:
     char findTheDifference(string s, string t) {
-        unordered_map<char , int > mpp;
-        for(auto it : t){
-            mpp[it]++;
-        }
-        for(auto it : s){
-            mpp[it]--;
-        }
-        for(auto it : mpp){
-            if(it.second !=0)return it.first;
-        }
-        return -1;
+      int sum = 0;
+      for(auto it : s){
+        sum+=(it - 'a');
+      }
+      int sum2 = 0;
+       for(auto it : t){
+        sum2+=(it - 'a');
+      }
+      int rem = sum2 - sum;
+      return (rem + 'a');
         
         
     }
