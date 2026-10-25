@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/akshara-001/LeetcodePractice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshara-001/LeetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/akshara-001/LeetcodePractice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/0049-group-anagrams) |
 | [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0389-find-the-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/0389-find-the-difference) |
