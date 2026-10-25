@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0454-4sum-ii) |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0491-non-decreasing-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0491-non-decreasing-subsequences) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0624-maximum-distance-in-arrays](https://github.com/akshara-001/LeetcodePractice/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0659-split-array-into-consecutive-subsequences) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0454-4sum-ii) |
 | [0491-non-decreasing-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0491-non-decreasing-subsequences) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0659-split-array-into-consecutive-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0740-delete-and-earn](https://github.com/akshara-001/LeetcodePractice/tree/master/0740-delete-and-earn) |
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/0300-longest-increasing-subsequence) |
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -260,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
 | [0389-find-the-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/0389-find-the-difference) |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
+| [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/akshara-001/LeetcodePractice/tree/master/0769-max-chunks-to-make-sorted) |
@@ -296,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
