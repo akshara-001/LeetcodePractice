@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/akshara-001/LeetcodePractice/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2364-count-number-of-bad-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2364-count-number-of-bad-pairs) |
 | [2404-most-frequent-even-element](https://github.com/akshara-001/LeetcodePractice/tree/master/2404-most-frequent-even-element) |
 | [2453-destroy-sequential-targets](https://github.com/akshara-001/LeetcodePractice/tree/master/2453-destroy-sequential-targets) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2351-first-letter-to-appear-twice](https://github.com/akshara-001/LeetcodePractice/tree/master/2351-first-letter-to-appear-twice) |
+| [2364-count-number-of-bad-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2364-count-number-of-bad-pairs) |
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
 | [2404-most-frequent-even-element](https://github.com/akshara-001/LeetcodePractice/tree/master/2404-most-frequent-even-element) |
 | [2453-destroy-sequential-targets](https://github.com/akshara-001/LeetcodePractice/tree/master/2453-destroy-sequential-targets) |
@@ -247,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2364-count-number-of-bad-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2364-count-number-of-bad-pairs) |
 | [2409-count-days-spent-together](https://github.com/akshara-001/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3886-sum-of-sortable-integers](https://github.com/akshara-001/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
@@ -389,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [2351-first-letter-to-appear-twice](https://github.com/akshara-001/LeetcodePractice/tree/master/2351-first-letter-to-appear-twice) |
+| [2364-count-number-of-bad-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2364-count-number-of-bad-pairs) |
 | [2404-most-frequent-even-element](https://github.com/akshara-001/LeetcodePractice/tree/master/2404-most-frequent-even-element) |
 | [2453-destroy-sequential-targets](https://github.com/akshara-001/LeetcodePractice/tree/master/2453-destroy-sequential-targets) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
