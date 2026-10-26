@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/akshara-001/LeetcodePractice/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2364-count-number-of-bad-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2364-count-number-of-bad-pairs) |
 | [2404-most-frequent-even-element](https://github.com/akshara-001/LeetcodePractice/tree/master/2404-most-frequent-even-element) |
 | [2453-destroy-sequential-targets](https://github.com/akshara-001/LeetcodePractice/tree/master/2453-destroy-sequential-targets) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
 | [2351-first-letter-to-appear-twice](https://github.com/akshara-001/LeetcodePractice/tree/master/2351-first-letter-to-appear-twice) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2364-count-number-of-bad-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2364-count-number-of-bad-pairs) |
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
 | [2404-most-frequent-even-element](https://github.com/akshara-001/LeetcodePractice/tree/master/2404-most-frequent-even-element) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2563-count-the-number-of-fair-pairs) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -317,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/akshara-001/LeetcodePractice/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/akshara-001/LeetcodePractice/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -395,6 +399,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -404,6 +409,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1696-jump-game-vi](https://github.com/akshara-001/LeetcodePractice/tree/master/1696-jump-game-vi) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
+| [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 ## Knapsack Problem
 |  |
 | ------- |
