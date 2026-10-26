@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
+| [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
+| [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/akshara-001/LeetcodePractice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1143-longest-common-subsequence) |
+| [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshara-001/LeetcodePractice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshara-001/LeetcodePractice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
@@ -280,6 +283,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1200-minimum-absolute-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1200-minimum-absolute-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
+| [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/akshara-001/LeetcodePractice/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -411,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0692-top-k-frequent-words) |
+| [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1814-count-nice-pairs-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/akshara-001/LeetcodePractice/tree/master/2351-first-letter-to-appear-twice) |
