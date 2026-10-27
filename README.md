@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
+| [1396-design-underground-system](https://github.com/akshara-001/LeetcodePractice/tree/master/1396-design-underground-system) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/akshara-001/LeetcodePractice/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -217,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/1021-remove-outermost-parentheses) |
 | [1143-longest-common-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1143-longest-common-subsequence) |
 | [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
+| [1396-design-underground-system](https://github.com/akshara-001/LeetcodePractice/tree/master/1396-design-underground-system) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshara-001/LeetcodePractice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshara-001/LeetcodePractice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
@@ -550,6 +552,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [1396-design-underground-system](https://github.com/akshara-001/LeetcodePractice/tree/master/1396-design-underground-system) |
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
 ## Number Theory
 |  |
