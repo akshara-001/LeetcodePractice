@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0764-largest-plus-sign](https://github.com/akshara-001/LeetcodePractice/tree/master/0764-largest-plus-sign) |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/akshara-001/LeetcodePractice/tree/master/0769-max-chunks-to-make-sorted) |
+| [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
 | [0978-longest-turbulent-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0978-longest-turbulent-subarray) |
 | [0983-minimum-cost-for-tickets](https://github.com/akshara-001/LeetcodePractice/tree/master/0983-minimum-cost-for-tickets) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0659-split-array-into-consecutive-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0692-top-k-frequent-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0692-top-k-frequent-words) |
 | [0740-delete-and-earn](https://github.com/akshara-001/LeetcodePractice/tree/master/0740-delete-and-earn) |
+| [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0354-russian-doll-envelopes](https://github.com/akshara-001/LeetcodePractice/tree/master/0354-russian-doll-envelopes) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/akshara-001/LeetcodePractice/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -553,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
 | [1396-design-underground-system](https://github.com/akshara-001/LeetcodePractice/tree/master/1396-design-underground-system) |
 | [1797-design-authentication-manager](https://github.com/akshara-001/LeetcodePractice/tree/master/1797-design-authentication-manager) |
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
