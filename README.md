@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2409-count-days-spent-together](https://github.com/akshara-001/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/akshara-001/LeetcodePractice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/3863-minimum-operations-to-sort-a-string) |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -437,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3092-most-frequent-ids](https://github.com/akshara-001/LeetcodePractice/tree/master/3092-most-frequent-ids) |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Knapsack Problem
 |  |
 | ------- |
@@ -596,4 +598,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1797-design-authentication-manager](https://github.com/akshara-001/LeetcodePractice/tree/master/1797-design-authentication-manager) |
+## Graph Theory
+|  |
+| ------- |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
+## Shortest Path
+|  |
+| ------- |
+| [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 <!---LeetCode Topics End-->
