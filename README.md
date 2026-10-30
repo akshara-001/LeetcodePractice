@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akshara-001/LeetcodePractice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0152-maximum-product-subarray) |
+| [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0219-contains-duplicate-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0219-contains-duplicate-ii) |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
 | [0239-sliding-window-maximum](https://github.com/akshara-001/LeetcodePractice/tree/master/0239-sliding-window-maximum) |
@@ -381,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
@@ -424,6 +426,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
@@ -501,6 +504,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
@@ -549,6 +553,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
