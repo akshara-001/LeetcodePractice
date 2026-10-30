@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0454-4sum-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0454-4sum-ii) |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0491-non-decreasing-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0491-non-decreasing-subsequences) |
+| [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0624-maximum-distance-in-arrays](https://github.com/akshara-001/LeetcodePractice/tree/master/0624-maximum-distance-in-arrays) |
 | [0646-maximum-length-of-pair-chain](https://github.com/akshara-001/LeetcodePractice/tree/master/0646-maximum-length-of-pair-chain) |
@@ -382,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
+| [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
@@ -423,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0221-maximal-square](https://github.com/akshara-001/LeetcodePractice/tree/master/0221-maximal-square) |
+| [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2661-first-completely-painted-row-or-column](https://github.com/akshara-001/LeetcodePractice/tree/master/2661-first-completely-painted-row-or-column) |
@@ -499,6 +502,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
+| [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
