@@ -100,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/akshara-001/LeetcodePractice/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3665-twisted-mirror-path-count](https://github.com/akshara-001/LeetcodePractice/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/akshara-001/LeetcodePractice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3886-sum-of-sortable-integers](https://github.com/akshara-001/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/akshara-001/LeetcodePractice/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
+| [3665-twisted-mirror-path-count](https://github.com/akshara-001/LeetcodePractice/tree/master/3665-twisted-mirror-path-count) |
 ## Hash Table
 |  |
 | ------- |
@@ -438,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [2661-first-completely-painted-row-or-column](https://github.com/akshara-001/LeetcodePractice/tree/master/2661-first-completely-painted-row-or-column) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3665-twisted-mirror-path-count](https://github.com/akshara-001/LeetcodePractice/tree/master/3665-twisted-mirror-path-count) |
 ## Simulation
 |  |
 | ------- |
