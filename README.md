@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0419-battleships-in-a-board](https://github.com/akshara-001/LeetcodePractice/tree/master/0419-battleships-in-a-board) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0454-4sum-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0454-4sum-ii) |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0491-non-decreasing-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0491-non-decreasing-subsequences) |
@@ -300,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0357-count-numbers-with-unique-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/0357-count-numbers-with-unique-digits) |
+| [0453-minimum-moves-to-equal-array-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1399-count-largest-group](https://github.com/akshara-001/LeetcodePractice/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
