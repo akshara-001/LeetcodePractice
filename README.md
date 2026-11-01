@@ -394,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/akshara-001/LeetcodePractice/tree/master/0207-course-schedule) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
+| [0310-minimum-height-trees](https://github.com/akshara-001/LeetcodePractice/tree/master/0310-minimum-height-trees) |
 | [0322-coin-change](https://github.com/akshara-001/LeetcodePractice/tree/master/0322-coin-change) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
@@ -527,6 +528,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/akshara-001/LeetcodePractice/tree/master/0207-course-schedule) |
+| [0310-minimum-height-trees](https://github.com/akshara-001/LeetcodePractice/tree/master/0310-minimum-height-trees) |
 | [0419-battleships-in-a-board](https://github.com/akshara-001/LeetcodePractice/tree/master/0419-battleships-in-a-board) |
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
@@ -653,6 +655,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/akshara-001/LeetcodePractice/tree/master/0207-course-schedule) |
+| [0310-minimum-height-trees](https://github.com/akshara-001/LeetcodePractice/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
@@ -670,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/akshara-001/LeetcodePractice/tree/master/0207-course-schedule) |
+| [0310-minimum-height-trees](https://github.com/akshara-001/LeetcodePractice/tree/master/0310-minimum-height-trees) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
