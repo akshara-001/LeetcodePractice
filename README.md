@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1814-count-nice-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1814-count-nice-pairs-in-an-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/akshara-001/LeetcodePractice/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1882-process-tasks-using-servers](https://github.com/akshara-001/LeetcodePractice/tree/master/1882-process-tasks-using-servers) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1955-count-number-of-special-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1955-count-number-of-special-subsequences) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/akshara-001/LeetcodePractice/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
@@ -481,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0659-split-array-into-consecutive-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0659-split-array-into-consecutive-subsequences) |
 | [0692-top-k-frequent-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0692-top-k-frequent-words) |
 | [1696-jump-game-vi](https://github.com/akshara-001/LeetcodePractice/tree/master/1696-jump-game-vi) |
+| [1882-process-tasks-using-servers](https://github.com/akshara-001/LeetcodePractice/tree/master/1882-process-tasks-using-servers) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
