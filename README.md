@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1200-minimum-absolute-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1200-minimum-absolute-difference) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1394-find-lucky-integer-in-an-array) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -462,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -509,6 +512,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0692-top-k-frequent-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0692-top-k-frequent-words) |
+| [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1399-count-largest-group](https://github.com/akshara-001/LeetcodePractice/tree/master/1399-count-largest-group) |
@@ -552,6 +556,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -604,6 +609,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
