@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0041-first-missing-positive](https://github.com/akshara-001/LeetcodePractice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/0049-group-anagrams) |
+| [0126-word-ladder-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/akshara-001/LeetcodePractice/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0219-contains-duplicate-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0219-contains-duplicate-ii) |
@@ -243,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/0049-group-anagrams) |
+| [0126-word-ladder-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/akshara-001/LeetcodePractice/tree/master/0127-word-ladder) |
 | [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
@@ -406,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Backtracking
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0126-word-ladder-ii) |
 | [0140-word-break-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0140-word-break-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/0301-remove-invalid-parentheses) |
 | [0357-count-numbers-with-unique-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/0357-count-numbers-with-unique-digits) |
@@ -415,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Breadth-First Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/akshara-001/LeetcodePractice/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/akshara-001/LeetcodePractice/tree/master/0207-course-schedule) |
@@ -722,5 +726,6 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bidirectional Search
 |  |
 | ------- |
+| [0126-word-ladder-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/akshara-001/LeetcodePractice/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
