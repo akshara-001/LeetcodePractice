@@ -162,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/akshara-001/LeetcodePractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2915-length-of-the-longest-subsequence-that-sums-to-target](https://github.com/akshara-001/LeetcodePractice/tree/master/2915-length-of-the-longest-subsequence-that-sums-to-target) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
@@ -275,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
 | [2409-count-days-spent-together](https://github.com/akshara-001/LeetcodePractice/tree/master/2409-count-days-spent-together) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/akshara-001/LeetcodePractice/tree/master/2452-words-within-two-edits-of-dictionary) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/akshara-001/LeetcodePractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/akshara-001/LeetcodePractice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -401,6 +403,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/akshara-001/LeetcodePractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 ## Prefix Sum
 |  |
 | ------- |
