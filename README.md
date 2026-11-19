@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2453-destroy-sequential-targets](https://github.com/akshara-001/LeetcodePractice/tree/master/2453-destroy-sequential-targets) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2661-first-completely-painted-row-or-column](https://github.com/akshara-001/LeetcodePractice/tree/master/2661-first-completely-painted-row-or-column) |
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2563-count-the-number-of-fair-pairs) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3886-sum-of-sortable-integers](https://github.com/akshara-001/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/akshara-001/LeetcodePractice/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2567-minimum-score-by-changing-two-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/akshara-001/LeetcodePractice/tree/master/3727-maximum-alternating-sum-of-squares) |
