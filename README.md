@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [0851-loud-and-rich](https://github.com/akshara-001/LeetcodePractice/tree/master/0851-loud-and-rich) |
 | [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
+| [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [0978-longest-turbulent-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0978-longest-turbulent-subarray) |
 | [0983-minimum-cost-for-tickets](https://github.com/akshara-001/LeetcodePractice/tree/master/0983-minimum-cost-for-tickets) |
 | [1014-best-sightseeing-pair](https://github.com/akshara-001/LeetcodePractice/tree/master/1014-best-sightseeing-pair) |
@@ -195,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0692-top-k-frequent-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0692-top-k-frequent-words) |
 | [0740-delete-and-earn](https://github.com/akshara-001/LeetcodePractice/tree/master/0740-delete-and-earn) |
 | [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
+| [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
 | [1218-longest-arithmetic-subsequence-of-given-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/1218-longest-arithmetic-subsequence-of-given-difference) |
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0357-count-numbers-with-unique-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1399-count-largest-group](https://github.com/akshara-001/LeetcodePractice/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
@@ -662,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
+| [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -719,6 +723,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Number Theory
 |  |
 | ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/akshara-001/LeetcodePractice/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Linked List
 |  |
@@ -766,4 +771,8 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0126-word-ladder-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/akshara-001/LeetcodePractice/tree/master/0127-word-ladder) |
+## Prime Factorization
+|  |
+| ------- |
+| [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 <!---LeetCode Topics End-->
