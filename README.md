@@ -129,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/akshara-001/LeetcodePractice/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3886-sum-of-sortable-integers](https://github.com/akshara-001/LeetcodePractice/tree/master/3886-sum-of-sortable-integers) |
+| [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/akshara-001/LeetcodePractice/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 ## Dynamic Programming
 |  |
@@ -237,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/akshara-001/LeetcodePractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
 ## Stack
 |  |
 | ------- |
@@ -324,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/akshara-001/LeetcodePractice/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2563-count-the-number-of-fair-pairs) |
+| [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
 ## Sliding Window
 |  |
 | ------- |
@@ -701,10 +704,12 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
 ## Hash Function
 |  |
 | ------- |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0718-maximum-length-of-repeated-subarray) |
+| [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
 ## Meet in the Middle
 |  |
 | ------- |
@@ -788,4 +793,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshara-001/LeetcodePractice/tree/master/1352-product-of-the-last-k-numbers) |
+## Suffix Array
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
