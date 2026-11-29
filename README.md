@@ -690,6 +690,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -764,6 +765,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [0851-loud-and-rich](https://github.com/akshara-001/LeetcodePractice/tree/master/0851-loud-and-rich) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
+| [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2392-build-a-matrix-with-conditions](https://github.com/akshara-001/LeetcodePractice/tree/master/2392-build-a-matrix-with-conditions) |
