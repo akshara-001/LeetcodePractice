@@ -320,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0718-maximum-length-of-repeated-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0911-online-election](https://github.com/akshara-001/LeetcodePractice/tree/master/0911-online-election) |
 | [1027-longest-arithmetic-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/1027-longest-arithmetic-subsequence) |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/akshara-001/LeetcodePractice/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
@@ -356,6 +357,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/akshara-001/LeetcodePractice/tree/master/1352-product-of-the-last-k-numbers) |
 | [1399-count-largest-group](https://github.com/akshara-001/LeetcodePractice/tree/master/1399-count-largest-group) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
@@ -703,6 +705,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Combinatorics
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Binary Tree
 |  |
@@ -750,6 +753,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/akshara-001/LeetcodePractice/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akshara-001/LeetcodePractice/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Linked List
@@ -811,4 +815,20 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
