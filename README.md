@@ -87,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2016-maximum-difference-between-increasing-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
@@ -655,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
@@ -793,6 +795,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2392-build-a-matrix-with-conditions](https://github.com/akshara-001/LeetcodePractice/tree/master/2392-build-a-matrix-with-conditions) |
@@ -853,4 +856,16 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
