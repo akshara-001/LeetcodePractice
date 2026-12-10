@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2256-minimum-average-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2256-minimum-average-difference) |
 | [2258-escape-the-spreading-fire](https://github.com/akshara-001/LeetcodePractice/tree/master/2258-escape-the-spreading-fire) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2295-replace-elements-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2295-replace-elements-in-an-array) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/akshara-001/LeetcodePractice/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2341-maximum-number-of-pairs-in-array) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
+| [2295-replace-elements-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2341-maximum-number-of-pairs-in-array) |
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
 | [2351-first-letter-to-appear-twice](https://github.com/akshara-001/LeetcodePractice/tree/master/2351-first-letter-to-appear-twice) |
@@ -562,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2295-replace-elements-in-an-array) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3360-stone-removal-game](https://github.com/akshara-001/LeetcodePractice/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akshara-001/LeetcodePractice/tree/master/3561-resulting-string-after-adjacent-removals) |
