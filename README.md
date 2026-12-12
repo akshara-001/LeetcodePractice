@@ -511,6 +511,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2258-escape-the-spreading-fire](https://github.com/akshara-001/LeetcodePractice/tree/master/2258-escape-the-spreading-fire) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshara-001/LeetcodePractice/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Longest Increasing Subsequence
 |  |
@@ -669,6 +670,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshara-001/LeetcodePractice/tree/master/2685-count-the-number-of-complete-components) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/akshara-001/LeetcodePractice/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/akshara-001/LeetcodePractice/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -727,6 +729,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshara-001/LeetcodePractice/tree/master/2685-count-the-number-of-complete-components) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Binary Search Tree
 |  |
@@ -808,6 +811,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
 | [2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/2316-count-unreachable-pairs-of-nodes-in-an-undirected-graph) |
 | [2392-build-a-matrix-with-conditions](https://github.com/akshara-001/LeetcodePractice/tree/master/2392-build-a-matrix-with-conditions) |
+| [2685-count-the-number-of-complete-components](https://github.com/akshara-001/LeetcodePractice/tree/master/2685-count-the-number-of-complete-components) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
