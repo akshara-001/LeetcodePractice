@@ -499,6 +499,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0463-island-perimeter](https://github.com/akshara-001/LeetcodePractice/tree/master/0463-island-perimeter) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
+| [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [1202-smallest-string-with-swaps](https://github.com/akshara-001/LeetcodePractice/tree/master/1202-smallest-string-with-swaps) |
@@ -658,6 +659,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
+| [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [0851-loud-and-rich](https://github.com/akshara-001/LeetcodePractice/tree/master/0851-loud-and-rich) |
@@ -720,6 +722,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0200-number-of-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
+| [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
@@ -807,6 +810,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0207-course-schedule](https://github.com/akshara-001/LeetcodePractice/tree/master/0207-course-schedule) |
 | [0310-minimum-height-trees](https://github.com/akshara-001/LeetcodePractice/tree/master/0310-minimum-height-trees) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
+| [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0851-loud-and-rich](https://github.com/akshara-001/LeetcodePractice/tree/master/0851-loud-and-rich) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
