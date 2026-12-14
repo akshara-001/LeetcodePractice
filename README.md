@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/akshara-001/LeetcodePractice/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
 | [1512-number-of-good-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/1512-number-of-good-pairs) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshara-001/LeetcodePractice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -508,6 +509,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -562,6 +564,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -670,6 +673,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -732,6 +736,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1202-smallest-string-with-swaps](https://github.com/akshara-001/LeetcodePractice/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
+| [1559-detect-cycles-in-2d-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
