@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/akshara-001/LeetcodePractice/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1696-jump-game-vi](https://github.com/akshara-001/LeetcodePractice/tree/master/1696-jump-game-vi) |
+| [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1711-count-good-meals](https://github.com/akshara-001/LeetcodePractice/tree/master/1711-count-good-meals) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1331-rank-transform-of-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1331-rank-transform-of-an-array) |
 | [1366-rank-teams-by-votes](https://github.com/akshara-001/LeetcodePractice/tree/master/1366-rank-teams-by-votes) |
 | [1481-least-number-of-unique-integers-after-k-removals](https://github.com/akshara-001/LeetcodePractice/tree/master/1481-least-number-of-unique-integers-after-k-removals) |
+| [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/akshara-001/LeetcodePractice/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -459,6 +461,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0532-k-diff-pairs-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/0532-k-diff-pairs-in-an-array) |
+| [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
@@ -738,6 +741,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1267-count-servers-that-communicate](https://github.com/akshara-001/LeetcodePractice/tree/master/1267-count-servers-that-communicate) |
 | [1559-detect-cycles-in-2d-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/1559-detect-cycles-in-2d-grid) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/akshara-001/LeetcodePractice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
@@ -821,6 +825,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0851-loud-and-rich](https://github.com/akshara-001/LeetcodePractice/tree/master/0851-loud-and-rich) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
