@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3092-most-frequent-ids](https://github.com/akshara-001/LeetcodePractice/tree/master/3092-most-frequent-ids) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/akshara-001/LeetcodePractice/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3341-find-minimum-time-to-reach-last-room-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akshara-001/LeetcodePractice/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -578,6 +579,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2392-build-a-matrix-with-conditions](https://github.com/akshara-001/LeetcodePractice/tree/master/2392-build-a-matrix-with-conditions) |
 | [2658-maximum-number-of-fish-in-a-grid](https://github.com/akshara-001/LeetcodePractice/tree/master/2658-maximum-number-of-fish-in-a-grid) |
 | [2661-first-completely-painted-row-or-column](https://github.com/akshara-001/LeetcodePractice/tree/master/2661-first-completely-painted-row-or-column) |
+| [3341-find-minimum-time-to-reach-last-room-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3665-twisted-mirror-path-count](https://github.com/akshara-001/LeetcodePractice/tree/master/3665-twisted-mirror-path-count) |
 ## Simulation
@@ -602,6 +604,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2349-design-a-number-container-system](https://github.com/akshara-001/LeetcodePractice/tree/master/2349-design-a-number-container-system) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/akshara-001/LeetcodePractice/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3092-most-frequent-ids](https://github.com/akshara-001/LeetcodePractice/tree/master/3092-most-frequent-ids) |
+| [3341-find-minimum-time-to-reach-last-room-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/akshara-001/LeetcodePractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
@@ -836,10 +839,12 @@ A collection of LeetCode questions to ace the coding interview!
 | [2392-build-a-matrix-with-conditions](https://github.com/akshara-001/LeetcodePractice/tree/master/2392-build-a-matrix-with-conditions) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/akshara-001/LeetcodePractice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/akshara-001/LeetcodePractice/tree/master/2685-count-the-number-of-complete-components) |
+| [3341-find-minimum-time-to-reach-last-room-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
+| [3341-find-minimum-time-to-reach-last-room-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3341-find-minimum-time-to-reach-last-room-i) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Geometry
 |  |
