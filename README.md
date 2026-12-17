@@ -514,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/akshara-001/LeetcodePractice/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1202-smallest-string-with-swaps](https://github.com/akshara-001/LeetcodePractice/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1254-number-of-closed-islands) |
@@ -833,6 +834,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
 | [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0851-loud-and-rich](https://github.com/akshara-001/LeetcodePractice/tree/master/0851-loud-and-rich) |
+| [1129-shortest-path-with-alternating-colors](https://github.com/akshara-001/LeetcodePractice/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/akshara-001/LeetcodePractice/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
