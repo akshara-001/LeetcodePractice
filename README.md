@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/akshara-001/LeetcodePractice/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshara-001/LeetcodePractice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/akshara-001/LeetcodePractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/akshara-001/LeetcodePractice/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/akshara-001/LeetcodePractice/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/akshara-001/LeetcodePractice/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
 | [3351-sum-of-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/3351-sum-of-good-subsequences) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshara-001/LeetcodePractice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/akshara-001/LeetcodePractice/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3665-twisted-mirror-path-count](https://github.com/akshara-001/LeetcodePractice/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/3693-climbing-stairs-ii) |
@@ -489,6 +491,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/akshara-001/LeetcodePractice/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2772-apply-operations-to-make-all-array-elements-equal-to-zero](https://github.com/akshara-001/LeetcodePractice/tree/master/2772-apply-operations-to-make-all-array-elements-equal-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/akshara-001/LeetcodePractice/tree/master/3364-minimum-positive-sum-subarray) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshara-001/LeetcodePractice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Backtracking
 |  |
 | ------- |
@@ -924,4 +927,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/akshara-001/LeetcodePractice/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/akshara-001/LeetcodePractice/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
