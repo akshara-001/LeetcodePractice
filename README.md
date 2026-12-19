@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1905-count-sub-islands](https://github.com/akshara-001/LeetcodePractice/tree/master/1905-count-sub-islands) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/akshara-001/LeetcodePractice/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1955-count-number-of-special-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1955-count-number-of-special-subsequences) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/akshara-001/LeetcodePractice/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
 | [1981-minimize-the-difference-between-target-and-chosen-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/1981-minimize-the-difference-between-target-and-chosen-elements) |
 | [1992-find-all-groups-of-farmland](https://github.com/akshara-001/LeetcodePractice/tree/master/1992-find-all-groups-of-farmland) |
@@ -310,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1771-maximize-palindrome-length-from-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1771-maximize-palindrome-length-from-subsequences) |
 | [1844-replace-all-digits-with-characters](https://github.com/akshara-001/LeetcodePractice/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/akshara-001/LeetcodePractice/tree/master/1871-jump-game-vii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1987-number-of-unique-good-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/1987-number-of-unique-good-subsequences) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshara-001/LeetcodePractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/akshara-001/LeetcodePractice/tree/master/1855-maximum-distance-between-a-pair-of-values) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/akshara-001/LeetcodePractice/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2563-count-the-number-of-fair-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2563-count-the-number-of-fair-pairs) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/akshara-001/LeetcodePractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
