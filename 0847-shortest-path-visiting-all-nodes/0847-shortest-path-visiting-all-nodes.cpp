@@ -4,7 +4,7 @@ int bfs (int node,vector<vector<int>>& graph, int n){
     int mask = (1 << n) - 1;
     queue<pair<int,int>> q;
     int ini  = 0;
-    vector<vector<bool>> vis(n, vector<bool>(mask, false));
+    vector<vector<bool>> vis(n, vector<bool>(1 << n, false));
     vis[node][ini|(1 <<node)] = true;
     int dist = 0;
     q.push({node,ini|(1 <<node)});
@@ -16,9 +16,10 @@ int bfs (int node,vector<vector<int>>& graph, int n){
         q.pop();
         if(cmask == mask)return dist;
         for(auto it : graph[curr]){
-            if(!vis[it][cmask]){
-                q.push({it, (cmask | (1 << it))});
-                vis[it][cmask] = true;
+            int newmask = cmask | (1 << it);
+            if(!vis[it][newmask]){
+                q.push({it, newmask});
+                vis[it][newmask] = true;
             }
         }
         }
