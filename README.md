@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2089-find-target-indices-after-sorting-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/akshara-001/LeetcodePractice/tree/master/2097-valid-arrangement-of-pairs) |
 | [2101-detonate-the-maximum-bombs](https://github.com/akshara-001/LeetcodePractice/tree/master/2101-detonate-the-maximum-bombs) |
+| [2104-sum-of-subarray-ranges](https://github.com/akshara-001/LeetcodePractice/tree/master/2104-sum-of-subarray-ranges) |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
 | [2256-minimum-average-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/2256-minimum-average-difference) |
@@ -278,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/akshara-001/LeetcodePractice/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/akshara-001/LeetcodePractice/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/akshara-001/LeetcodePractice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/akshara-001/LeetcodePractice/tree/master/2104-sum-of-subarray-ranges) |
 | [2865-beautiful-towers-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2865-beautiful-towers-i) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/akshara-001/LeetcodePractice/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
@@ -285,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0768-max-chunks-to-make-sorted-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0768-max-chunks-to-make-sorted-ii) |
 | [0769-max-chunks-to-make-sorted](https://github.com/akshara-001/LeetcodePractice/tree/master/0769-max-chunks-to-make-sorted) |
+| [2104-sum-of-subarray-ranges](https://github.com/akshara-001/LeetcodePractice/tree/master/2104-sum-of-subarray-ranges) |
 | [2865-beautiful-towers-i](https://github.com/akshara-001/LeetcodePractice/tree/master/2865-beautiful-towers-i) |
 ## String
 |  |
