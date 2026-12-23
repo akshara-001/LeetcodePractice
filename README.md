@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/akshara-001/LeetcodePractice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/akshara-001/LeetcodePractice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2218-maximum-value-of-k-coins-from-piles](https://github.com/akshara-001/LeetcodePractice/tree/master/2218-maximum-value-of-k-coins-from-piles) |
+| [2262-total-appeal-of-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/2262-total-appeal-of-a-string) |
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
 | [2547-minimum-cost-to-split-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2547-minimum-cost-to-split-an-array) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/akshara-001/LeetcodePractice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/akshara-001/LeetcodePractice/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/akshara-001/LeetcodePractice/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2201-count-artifacts-that-can-be-extracted](https://github.com/akshara-001/LeetcodePractice/tree/master/2201-count-artifacts-that-can-be-extracted) |
+| [2262-total-appeal-of-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/2262-total-appeal-of-a-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2295-replace-elements-in-an-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2295-replace-elements-in-an-array) |
 | [2341-maximum-number-of-pairs-in-array](https://github.com/akshara-001/LeetcodePractice/tree/master/2341-maximum-number-of-pairs-in-array) |
@@ -325,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/akshara-001/LeetcodePractice/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/akshara-001/LeetcodePractice/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/akshara-001/LeetcodePractice/tree/master/2262-total-appeal-of-a-string) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/akshara-001/LeetcodePractice/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2351-first-letter-to-appear-twice](https://github.com/akshara-001/LeetcodePractice/tree/master/2351-first-letter-to-appear-twice) |
 | [2370-longest-ideal-subsequence](https://github.com/akshara-001/LeetcodePractice/tree/master/2370-longest-ideal-subsequence) |
