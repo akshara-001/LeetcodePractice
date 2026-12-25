@@ -397,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0357-count-numbers-with-unique-digits](https://github.com/akshara-001/LeetcodePractice/tree/master/0357-count-numbers-with-unique-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/akshara-001/LeetcodePractice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0672-bulb-switcher-ii) |
 | [0952-largest-component-size-by-common-factor](https://github.com/akshara-001/LeetcodePractice/tree/master/0952-largest-component-size-by-common-factor) |
 | [1040-moving-stones-until-consecutive-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/1040-moving-stones-until-consecutive-ii) |
 | [1201-ugly-number-iii](https://github.com/akshara-001/LeetcodePractice/tree/master/1201-ugly-number-iii) |
@@ -532,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0463-island-perimeter](https://github.com/akshara-001/LeetcodePractice/tree/master/0463-island-perimeter) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0672-bulb-switcher-ii) |
 | [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
@@ -570,6 +572,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0389-find-the-difference](https://github.com/akshara-001/LeetcodePractice/tree/master/0389-find-the-difference) |
 | [0491-non-decreasing-subsequences](https://github.com/akshara-001/LeetcodePractice/tree/master/0491-non-decreasing-subsequences) |
+| [0672-bulb-switcher-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0672-bulb-switcher-ii) |
 | [0698-partition-to-k-equal-sum-subsets](https://github.com/akshara-001/LeetcodePractice/tree/master/0698-partition-to-k-equal-sum-subsets) |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/akshara-001/LeetcodePractice/tree/master/0847-shortest-path-visiting-all-nodes) |
 | [1755-closest-subsequence-sum](https://github.com/akshara-001/LeetcodePractice/tree/master/1755-closest-subsequence-sum) |
@@ -705,6 +708,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0472-concatenated-words](https://github.com/akshara-001/LeetcodePractice/tree/master/0472-concatenated-words) |
 | [0529-minesweeper](https://github.com/akshara-001/LeetcodePractice/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/akshara-001/LeetcodePractice/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0672-bulb-switcher-ii) |
 | [0685-redundant-connection-ii](https://github.com/akshara-001/LeetcodePractice/tree/master/0685-redundant-connection-ii) |
 | [0695-max-area-of-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0695-max-area-of-island) |
 | [0827-making-a-large-island](https://github.com/akshara-001/LeetcodePractice/tree/master/0827-making-a-large-island) |
