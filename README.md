@@ -886,6 +886,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1129-shortest-path-with-alternating-colors](https://github.com/akshara-001/LeetcodePractice/tree/master/1129-shortest-path-with-alternating-colors) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/akshara-001/LeetcodePractice/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1697-checking-existence-of-edge-length-limited-paths](https://github.com/akshara-001/LeetcodePractice/tree/master/1697-checking-existence-of-edge-length-limited-paths) |
+| [1791-find-center-of-star-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1791-find-center-of-star-graph) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/akshara-001/LeetcodePractice/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1971-find-if-path-exists-in-graph](https://github.com/akshara-001/LeetcodePractice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2076-process-restricted-friend-requests](https://github.com/akshara-001/LeetcodePractice/tree/master/2076-process-restricted-friend-requests) |
